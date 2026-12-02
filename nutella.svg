@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="#3b2418"/>
+<ellipse cx="200" cy="160" rx="170" ry="125" fill="#6b4226"/>
+<circle cx="200" cy="150" r="120" fill="#d9a45b"/>
+<circle cx="200" cy="150" r="104" fill="#5d3a1a"/>
+<circle cx="169" cy="135" r="25" fill="#5d3a1a" opacity=".95"/>
+<circle cx="237" cy="153" r="23" fill="#5d3a1a" opacity=".95"/>
+<circle cx="223" cy="103" r="18" fill="#5d3a1a" opacity=".95"/>
+<circle cx="238" cy="158" r="17" fill="#5d3a1a" opacity=".95"/>
+<circle cx="200" cy="226" r="21" fill="#5d3a1a" opacity=".95"/>
+<circle cx="266" cy="169" r="25" fill="#5d3a1a" opacity=".95"/>
+<circle cx="179" cy="177" r="26" fill="#5d3a1a" opacity=".95"/>
+<circle cx="199" cy="164" r="20" fill="#5d3a1a" opacity=".95"/>
+<circle cx="194" cy="141" r="28" fill="#5d3a1a" opacity=".95"/>
+<circle cx="212" cy="135" r="23" fill="#5d3a1a" opacity=".95"/>
+<circle cx="197" cy="148" r="16" fill="#5d3a1a" opacity=".95"/>
+<circle cx="201" cy="166" r="20" fill="#5d3a1a" opacity=".95"/>
+<circle cx="140" cy="136" r="19" fill="#5d3a1a" opacity=".95"/>
+<circle cx="183" cy="190" r="22" fill="#5d3a1a" opacity=".95"/>
+<circle cx="144" cy="161" r="10" fill="#e74c3c"/>
+<circle cx="180" cy="189" r="10" fill="#e74c3c"/>
+<circle cx="247" cy="78" r="10" fill="#e74c3c"/>
+<circle cx="200" cy="153" r="10" fill="#e74c3c"/>
+<circle cx="183" cy="201" r="10" fill="#e74c3c"/>
+<circle cx="273" cy="186" r="10" fill="#e74c3c"/>
+<circle cx="230" cy="166" r="10" fill="#e74c3c"/>
+<circle cx="276" cy="123" r="10" fill="#e74c3c"/>
+<circle cx="250" cy="218" r="10" fill="#e74c3c"/>
+<circle cx="206" cy="112" r="10" fill="#e74c3c"/>
+</svg>
