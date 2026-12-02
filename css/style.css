@@ -1,0 +1,813 @@
+/* ==========================================================
+   Lazarone Pizzaria di Napoli — folha de estilos
+   Cores inspiradas na bandeira italiana e no forno a lenha
+   ========================================================== */
+
+:root {
+    --vermelho: #c0392b;
+    --vermelho-escuro: #a83224;
+    --verde: #2e8b3d;
+    --dourado: #e9b44c;
+    --creme: #f7f1dc;
+    --creme-claro: #fbf8ee;
+    --marrom: #3b2418;
+    --texto: #2b2420;
+    --texto-suave: #6b5d52;
+    --branco: #ffffff;
+    --borda: #e6dcc4;
+    --sombra: 0 6px 20px rgba(59, 36, 24, 0.12);
+    --raio: 12px;
+    --fonte-titulo: "Playfair Display", Georgia, serif;
+    --fonte-texto: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    color: var(--texto);
+    background: var(--creme-claro);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--vermelho);
+}
+
+a:hover {
+    color: var(--vermelho-escuro);
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--marrom);
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 22px;
+    margin-bottom: 16px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--texto-suave);
+    max-width: 650px;
+    margin: 0 auto 36px;
+}
+
+/* ---------- Cabeçalho ---------- */
+#topo {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--marrom);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Faixinha verde, branco e vermelho */
+.faixa-italia {
+    height: 6px;
+    background: linear-gradient(to right,
+        var(--verde) 0 33.33%,
+        var(--branco) 33.33% 66.66%,
+        var(--vermelho) 66.66% 100%);
+}
+
+.topo-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--creme);
+    font-family: var(--fonte-titulo);
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.logo:hover {
+    color: var(--creme);
+}
+
+.logo img {
+    width: 52px;
+    height: 52px;
+}
+
+.logo span {
+    display: block;
+    font-family: var(--fonte-texto);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dourado);
+    margin-top: 4px;
+}
+
+#menu ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0;
+    margin: 0;
+}
+
+#menu li {
+    margin: 0;
+}
+
+#menu a {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 999px;
+    color: var(--creme);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+
+#menu a:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+#menu a.ativo {
+    background: var(--vermelho);
+    color: var(--branco);
+}
+
+/* ---------- Mensagem de boas-vindas ---------- */
+#boasVindas {
+    background: var(--dourado);
+    color: var(--marrom);
+    text-align: center;
+    font-weight: 600;
+    padding: 10px 20px;
+}
+
+/* ---------- Hero (página inicial) ---------- */
+.hero {
+    text-align: center;
+    color: var(--creme);
+    padding: 110px 20px 90px;
+    background:
+        linear-gradient(rgba(30, 15, 8, 0.72), rgba(30, 15, 8, 0.72)),
+        url("https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600&q=70&auto=format&fit=crop") center / cover,
+        var(--marrom);
+}
+
+.hero h1 {
+    color: var(--branco);
+    font-size: clamp(2.2rem, 6vw, 3.8rem);
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 640px;
+    margin: 0 auto 28px;
+}
+
+.hero .btn {
+    margin: 6px;
+}
+
+#statusFuncionamento {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+#statusFuncionamento.aberto {
+    background: var(--verde);
+    color: var(--branco);
+}
+
+#statusFuncionamento.fechado {
+    background: var(--vermelho);
+    color: var(--branco);
+}
+
+/* ---------- Banner das páginas internas ---------- */
+.banner-pagina {
+    text-align: center;
+    padding: 70px 20px 60px;
+    background: linear-gradient(135deg, var(--vermelho-escuro), var(--marrom));
+    color: var(--creme);
+}
+
+.banner-pagina h1 {
+    color: var(--branco);
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 8px;
+}
+
+.banner-pagina p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* ---------- Botões ---------- */
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border: 2px solid var(--vermelho);
+    border-radius: 999px;
+    background: var(--vermelho);
+    color: var(--branco);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background: var(--vermelho-escuro);
+    border-color: var(--vermelho-escuro);
+    color: var(--branco);
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background: transparent;
+    border-color: var(--creme);
+    color: var(--creme);
+}
+
+.btn-secundario:hover {
+    background: var(--creme);
+    border-color: var(--creme);
+    color: var(--marrom);
+}
+
+.btn-pequeno {
+    padding: 7px 18px;
+    font-size: 0.9rem;
+}
+
+/* ---------- Grade de cards ---------- */
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: var(--branco);
+    border-radius: var(--raio);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(59, 36, 24, 0.18);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-corpo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-corpo p {
+    color: var(--texto-suave);
+}
+
+.card-rodape {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.card.destaque {
+    outline: 3px solid var(--dourado);
+}
+
+.selo {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 1;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--vermelho);
+    color: var(--branco);
+    font-size: 0.8rem;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.selo-verde {
+    background: var(--verde);
+}
+
+.preco {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--vermelho);
+}
+
+.preco-antigo {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--texto-suave);
+    text-decoration: line-through;
+}
+
+/* ---------- Seções e colunas ---------- */
+.fundo-claro {
+    background: var(--creme);
+}
+
+.duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+figure img {
+    width: 100%;
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+}
+
+figcaption {
+    margin-top: 10px;
+    text-align: center;
+    font-style: italic;
+    color: var(--texto-suave);
+}
+
+/* ---------- Tabelas ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 32px 0;
+    background: var(--branco);
+    border-radius: var(--raio);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+caption {
+    font-family: var(--fonte-titulo);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--marrom);
+    padding-bottom: 12px;
+}
+
+th, td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--borda);
+}
+
+th {
+    background: var(--marrom);
+    color: var(--creme);
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background: var(--creme-claro);
+}
+
+tbody tr:hover {
+    background: var(--creme);
+}
+
+.valor {
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* ---------- Cardápio ---------- */
+.indice-cardapio {
+    position: sticky;
+    top: 90px;
+    z-index: 50;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 40px;
+    background: var(--branco);
+    border-radius: 999px;
+    box-shadow: var(--sombra);
+}
+
+.indice-cardapio a {
+    padding: 6px 16px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    color: var(--marrom);
+}
+
+.indice-cardapio a:hover {
+    background: var(--vermelho);
+    color: var(--branco);
+}
+
+#promocoes {
+    padding: 28px 32px;
+    margin-bottom: 50px;
+    border-left: 6px solid var(--vermelho);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, #fff6e0, var(--creme));
+    box-shadow: var(--sombra);
+}
+
+#promocoes h2 {
+    text-align: left;
+}
+
+.lista-promo {
+    margin: 0;
+}
+
+.categoria {
+    padding: 30px 0;
+    scroll-margin-top: 170px;
+}
+
+.categoria > h2 {
+    margin-bottom: 30px;
+}
+
+.categoria > h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    margin: 12px auto 0;
+    border-radius: 2px;
+    background: linear-gradient(to right, var(--verde) 33%, var(--branco) 33% 66%, var(--vermelho) 66%);
+}
+
+.grade-bebidas {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+}
+
+.grade-bebidas img {
+    height: 150px;
+    object-fit: cover;
+}
+
+/* ---------- Galeria ---------- */
+#fotoPrincipal {
+    max-width: 800px;
+    margin: 0 auto 24px;
+}
+
+#imagemGrande {
+    height: 460px;
+    object-fit: cover;
+    transition: opacity 0.3s;
+}
+
+#imagemGrande.trocando {
+    opacity: 0;
+}
+
+.miniaturas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 12px;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.miniatura {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid transparent;
+    opacity: 0.65;
+    cursor: pointer;
+    transition: opacity 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.miniatura:hover {
+    opacity: 1;
+    transform: scale(1.04);
+}
+
+.miniatura.selecionada {
+    opacity: 1;
+    border-color: var(--vermelho);
+}
+
+.galeria-grade figure img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* ---------- Sobre ---------- */
+.citacao {
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: clamp(1.2rem, 3vw, 1.7rem);
+    color: var(--creme);
+    background: var(--vermelho);
+}
+
+.linha-tempo {
+    list-style: none;
+    padding-left: 0;
+    border-left: 3px solid var(--vermelho);
+}
+
+.linha-tempo li {
+    position: relative;
+    padding: 0 0 18px 24px;
+}
+
+.linha-tempo li::before {
+    content: "";
+    position: absolute;
+    left: -9px;
+    top: 6px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--dourado);
+    border: 3px solid var(--vermelho);
+}
+
+dt {
+    font-weight: 700;
+    color: var(--vermelho);
+    margin-top: 12px;
+}
+
+dd {
+    margin-left: 0;
+    color: var(--texto-suave);
+}
+
+/* ---------- Contato / formulário ---------- */
+#formContato {
+    background: var(--branco);
+    padding: 32px;
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--marrom);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 2px solid var(--borda);
+    border-radius: 8px;
+    background: var(--creme-claro);
+    font: inherit;
+    color: var(--texto);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgba(46, 139, 61, 0.15);
+}
+
+.campo.invalido input,
+.campo.invalido select,
+.campo.invalido textarea {
+    border-color: var(--vermelho);
+}
+
+.msg-erro {
+    display: block;
+    min-height: 1.2em;
+    margin-top: 4px;
+    font-size: 0.85rem;
+    color: var(--vermelho);
+}
+
+.msg-sucesso {
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    background: #e3f3e5;
+    border-left: 5px solid var(--verde);
+    color: #1f5f2a;
+    font-weight: 600;
+}
+
+.info-contato {
+    list-style: none;
+    padding-left: 0;
+}
+
+.info-contato li {
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--borda);
+}
+
+/* ---------- Aviso de pedido (criado pelo JavaScript) ---------- */
+.aviso {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    z-index: 200;
+    max-width: calc(100% - 32px);
+    padding: 14px 24px;
+    border-radius: 999px;
+    background: var(--marrom);
+    color: var(--creme);
+    font-weight: 600;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    transform: translate(-50%, 120px);
+    opacity: 0;
+    transition: transform 0.35s, opacity 0.35s;
+}
+
+.aviso.visivel {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+/* ---------- Rodapé ---------- */
+#rodape {
+    padding: 40px 20px;
+    text-align: center;
+    background: var(--marrom);
+    color: var(--creme);
+    font-size: 0.95rem;
+    border-top: 6px solid var(--vermelho);
+}
+
+#rodape p {
+    margin-bottom: 8px;
+}
+
+#rodape a {
+    color: var(--dourado);
+}
+
+/* ---------- Celular e tablet ---------- */
+@media (max-width: 860px) {
+    .topo-conteudo {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #menu ul {
+        justify-content: center;
+    }
+
+    .duas-colunas {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .indice-cardapio {
+        position: static;
+        border-radius: var(--raio);
+    }
+
+    .categoria {
+        scroll-margin-top: 150px;
+    }
+}
+
+@media (max-width: 560px) {
+    #topo {
+        position: static;
+    }
+
+    #menu a {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+    }
+
+    .container {
+        padding: 40px 16px;
+    }
+
+    .hero {
+        padding: 70px 16px 60px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    #imagemGrande {
+        height: 260px;
+    }
+
+    #formContato {
+        padding: 22px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    .categoria {
+        scroll-margin-top: 20px;
+    }
+}
