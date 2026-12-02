@@ -4,6 +4,8 @@ Site institucional de uma pizzaria napolitana, feito com **HTML, CSS e JavaScrip
 
 > *30 anos de tradição, uma paixão que não sai do forno!*
 
+🔗 **Ver o site:** https://maiaralazaroni.github.io/pizzaria-lazarone/
+
 ## Páginas
 
 | Página | Arquivo | Conteúdo |
@@ -38,4 +40,5 @@ pizzaria-lazarone/
 
 ## Como abrir
 
-Abra o arquivo `index.html` no Google Chrome.
+- **Online:** acesse https://maiaralazaroni.github.io/pizzaria-lazarone/
+- **No computador:** baixe o repositório e abra o arquivo `index.html` no navegador.
