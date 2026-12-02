@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Fotos | Lazarone Pizzaria di Napoli</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho com logo e navegação (repetido em todas as páginas) -->
+    <header id="topo">
+        <div class="faixa-italia"></div>
+        <div class="topo-conteudo">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" alt="Logo da Lazarone Pizzaria">
+                <div>Lazarone<span>Pizzaria di Napoli</span></div>
+            </a>
+            <nav id="menu">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="galeria.html" class="ativo">Galeria</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato / Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-pagina">
+            <h1>Galeria de Fotos</h1>
+            <p>Um pouco do nosso forno, das nossas pizzas e do nosso salão.</p>
+        </section>
+
+        <section class="container">
+            <h2>Clique nas miniaturas</h2>
+            <p class="subtitulo">Escolha uma foto abaixo para vê-la em tamanho grande.</p>
+
+            <figure id="fotoPrincipal">
+                <img id="imagemGrande" src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/margherita.svg'" alt="Pizza Margherita saindo do forno">
+                <figcaption id="legendaGrande">Pizza Margherita saindo do forno</figcaption>
+            </figure>
+
+            <div class="miniaturas">
+                <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/margherita.svg'" alt="Pizza Margherita saindo do forno" class="miniatura selecionada" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/lazarone.svg'" alt="Pizza Lazarone, a especial da casa" class="miniatura" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/forno.svg'" alt="Nosso forno a lenha aceso" class="miniatura" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1685397067025-d293a18099ba?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/salao.svg'" alt="Salão da pizzaria" class="miniatura" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1558138838-76294be30005?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/pizzaiolo.svg'" alt="Nosso pizzaiolo" class="miniatura" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/tiramisu.svg'" alt="Tiramisù artesanal" class="miniatura" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bebidas.svg'" alt="Carta de bebidas" class="miniatura" onclick="trocarImagem(this)">
+                <img src="https://images.unsplash.com/photo-1584782930656-e2bc1e803fc7?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/parma-rucula.svg'" alt="Pizza de Parma e Rúcula" class="miniatura" onclick="trocarImagem(this)">
+            </div>
+
+            <h2>Mais delícias</h2>
+            <p class="subtitulo">Pratos que fazem sucesso entre nossos clientes.</p>
+            <div class="grade galeria-grade">
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1620374645310-f9d97e733268?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/funghi.svg'" alt="Funghi al Tartufo">
+                    <figcaption>Funghi al Tartufo</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/quatro-queijos.svg'" alt="Quatro Queijos">
+                    <figcaption>Quatro Queijos</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bruschetta.svg'" alt="Bruschetta Napoletana">
+                    <figcaption>Bruschetta Napoletana</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1690642109209-18176b898182?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/arancini.svg'" alt="Arancini dourados">
+                    <figcaption>Arancini dourados</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1772494047824-c664b7e24ee8?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/cannoli.svg'" alt="Cannoli siciliano">
+                    <figcaption>Cannoli siciliano</figcaption>
+                </figure>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1767114916329-9b5649724379?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/nutella.svg'" alt="Pizza de Nutella com morangos">
+                    <figcaption>Pizza de Nutella com morangos</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+        <p><strong>Lazarone Pizzaria di Napoli</strong> — 30 anos de tradição, uma paixão que não sai do forno!</p>
+        <p>Rua das Pizzas, 300 — Centro · Tel.: (24) 3333-4444</p>
+        <p>Siga-nos no <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> ·
+           Veja como chegar no <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></p>
+        <p>Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (licença gratuita)</p>
+        <p>&copy; <span id="ano">2026</span> Lazarone Pizzaria. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

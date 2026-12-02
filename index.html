@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | Lazarone Pizzaria di Napoli</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho com logo e navegação (repetido em todas as páginas) -->
+    <header id="topo">
+        <div class="faixa-italia"></div>
+        <div class="topo-conteudo">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" alt="Logo da Lazarone Pizzaria">
+                <div>Lazarone<span>Pizzaria di Napoli</span></div>
+            </a>
+            <nav id="menu">
+                <ul>
+                <li><a href="index.html" class="ativo">Home</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato / Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div id="boasVindas">Benvenuti alla Lazarone!</div>
+
+        <section class="hero">
+            <h1>Lazarone Pizzaria di Napoli</h1>
+            <p>Há mais de <strong style="color:#e9b44c">30 anos</strong> levando à mesa o verdadeiro sabor da <em>tradição napolitana</em>.</p>
+            <a href="cardapio.html" class="btn">Ver Cardápio</a>
+            <a href="contato.html" class="btn btn-secundario">Reservar Mesa</a>
+            <br>
+            <span id="statusFuncionamento">Verificando horário...</span>
+        </section>
+
+        <section class="container">
+            <h2>Os favoritos da casa</h2>
+            <p class="subtitulo">Massa de fermentação lenta, molho de tomate italiano e forno a lenha a 450 °C.</p>
+            <div class="grade">
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/margherita.svg'" alt="Margherita">
+                    <div class="card-corpo">
+                        <h3>Margherita</h3>
+                        <p>Molho de tomate San Marzano, mozzarella de búfala e manjericão fresco.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 59,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Margherita', '59,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card destaque">
+                    <span class="selo ">Especial da casa</span>
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/lazarone.svg'" alt="Pizza Lazarone">
+                    <div class="card-corpo">
+                        <h3>Pizza Lazarone</h3>
+                        <p>A especial da casa: linguiça artesanal, cogumelos, azeitonas pretas e manjericão.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 79,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Pizza Lazarone', '79,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/diavola.svg'" alt="Diavola">
+                    <div class="card-corpo">
+                        <h3>Diavola</h3>
+                        <p>Salame picante, pimenta calabresa e mozzarella. Para quem gosta de emoção!</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 69,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Diavola', '69,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="fundo-claro">
+            <div class="container duas-colunas">
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/forno.svg'" alt="Forno a lenha da Lazarone">
+                    <figcaption>Nosso forno a lenha: o coração da pizzaria.</figcaption>
+                </figure>
+                <div>
+                    <h2 style="text-align:left">Por que a Lazarone?</h2>
+                    <ul>
+                        <li><strong>Massa artesanal</strong> com 48 horas de fermentação natural.</li>
+                        <li>Ingredientes <em>importados da Itália</em> e produtores locais.</li>
+                        <li>Forno a lenha tradicional, como em Nápoles.</li>
+                        <li>Ambiente familiar, perfeito para celebrar.</li>
+                    </ul>
+                    <a href="sobre.html" class="btn">Conheça nossa história</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <table>
+                <caption>Horário de funcionamento</caption>
+                <thead>
+                    <tr><th>Dia</th><th>Salão</th><th>Delivery</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Segunda-feira</td><td>Fechado</td><td>Fechado</td></tr>
+                    <tr><td>Terça a quinta</td><td>18h às 23h30</td><td>18h às 23h</td></tr>
+                    <tr><td>Sexta e sábado</td><td>18h às 23h30</td><td>18h às 23h30</td></tr>
+                    <tr><td>Domingo</td><td>18h às 23h30</td><td>18h às 23h</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+        <p><strong>Lazarone Pizzaria di Napoli</strong> — 30 anos de tradição, uma paixão que não sai do forno!</p>
+        <p>Rua das Pizzas, 300 — Centro · Tel.: (24) 3333-4444</p>
+        <p>Siga-nos no <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> ·
+           Veja como chegar no <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></p>
+        <p>Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (licença gratuita)</p>
+        <p>&copy; <span id="ano">2026</span> Lazarone Pizzaria. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato e Reservas | Lazarone Pizzaria di Napoli</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho com logo e navegação (repetido em todas as páginas) -->
+    <header id="topo">
+        <div class="faixa-italia"></div>
+        <div class="topo-conteudo">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" alt="Logo da Lazarone Pizzaria">
+                <div>Lazarone<span>Pizzaria di Napoli</span></div>
+            </a>
+            <nav id="menu">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cardapio.html">Cardápio</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html" class="ativo">Contato / Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-pagina">
+            <h1>Contato / Reservas</h1>
+            <p>Reserve sua mesa ou envie sua mensagem. Será um prazer recebê-lo!</p>
+        </section>
+
+        <section class="container duas-colunas" style="align-items:start">
+            <form id="formContato" action="#" method="post" novalidate>
+                <h2 style="text-align:left">Fale conosco</h2>
+
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                    <span class="msg-erro" id="erro-nome"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="nome@email.com">
+                    <span class="msg-erro" id="erro-email"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(24) 99999-9999">
+                    <span class="msg-erro" id="erro-telefone"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option value="">-- Selecione --</option>
+                        <option value="reserva">Reserva de mesa</option>
+                        <option value="evento">Aniversário / Evento</option>
+                        <option value="delivery">Delivery</option>
+                        <option value="elogio">Elogio ou sugestão</option>
+                        <option value="reclamacao">Reclamação</option>
+                    </select>
+                    <span class="msg-erro" id="erro-assunto"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Ex.: Gostaria de reservar uma mesa para 4 pessoas no sábado às 20h."></textarea>
+                    <span class="msg-erro" id="erro-mensagem"></span>
+                </div>
+
+                <button type="submit" class="btn">Enviar mensagem</button>
+            </form>
+
+            <div>
+                <h2 style="text-align:left">Onde estamos</h2>
+                <ul class="info-contato">
+                    <li>📍 <strong>Endereço:</strong> Rua das Pizzas, 300 — Centro</li>
+                    <li>📞 <strong>Telefone:</strong> (24) 3333-4444</li>
+                    <li>💬 <strong>WhatsApp:</strong> (24) 99999-0000</li>
+                    <li>✉️ <strong>E-mail:</strong> contato@lazarone.com.br</li>
+                </ul>
+                <p>Status agora: <span id="statusFuncionamento">Verificando...</span></p>
+
+                <table>
+                    <caption>Horários para reserva</caption>
+                    <thead>
+                        <tr><th>Dia</th><th>Horários disponíveis</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Terça a quinta</td><td>18h30, 19h30, 20h30, 21h30</td></tr>
+                        <tr><td>Sexta e sábado</td><td>18h30, 20h00, 21h30</td></tr>
+                        <tr><td>Domingo</td><td>18h30, 19h30, 20h30</td></tr>
+                    </tbody>
+                </table>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1685397067025-d293a18099ba?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/salao.svg'" alt="Salão da Lazarone Pizzaria">
+                    <figcaption>Nosso salão aguarda você e sua família.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+        <p><strong>Lazarone Pizzaria di Napoli</strong> — 30 anos de tradição, uma paixão que não sai do forno!</p>
+        <p>Rua das Pizzas, 300 — Centro · Tel.: (24) 3333-4444</p>
+        <p>Siga-nos no <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> ·
+           Veja como chegar no <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></p>
+        <p>Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (licença gratuita)</p>
+        <p>&copy; <span id="ano">2026</span> Lazarone Pizzaria. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

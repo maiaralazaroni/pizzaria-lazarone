@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio | Lazarone Pizzaria di Napoli</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho com logo e navegação (repetido em todas as páginas) -->
+    <header id="topo">
+        <div class="faixa-italia"></div>
+        <div class="topo-conteudo">
+            <a href="index.html" class="logo">
+                <img src="img/logo.svg" alt="Logo da Lazarone Pizzaria">
+                <div>Lazarone<span>Pizzaria di Napoli</span></div>
+            </a>
+            <nav id="menu">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cardapio.html" class="ativo">Cardápio</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato / Reservas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-pagina">
+            <h1>Il Nostro Menù</h1>
+            <p>Receitas napolitanas preparadas na hora, no forno a lenha.</p>
+        </section>
+
+        <div class="container">
+            <nav class="indice-cardapio">
+                <a href="#entradas">Entradas</a>
+                <a href="#tradicionais">Pizzas Tradicionais</a>
+                <a href="#especiais">Pizzas Especiais</a>
+                <a href="#sobremesas">Sobremesas</a>
+                <a href="#bebidas">Bebidas</a>
+            </nav>
+
+            <!-- Promoções em destaque -->
+            <section id="promocoes">
+                <h2>🔥 Promoções da semana</h2>
+                <ul class="lista-promo">
+                    <li><strong>Terça em Dobro:</strong> na compra de uma pizza grande, a segunda sai pela <em>metade do preço</em>.</li>
+                    <li><strong>Combo Famiglia:</strong> 2 pizzas grandes + refrigerante 2 L por <strong>R$ 139,90</strong>.</li>
+                    <li><strong>Aniversariante do dia</strong> ganha a sobremesa (com documento).</li>
+                </ul>
+            </section>
+
+            <section id="entradas" class="categoria">
+                <h2>Entradas (Antipasti)</h2>
+                <div class="grade">
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bruschetta.svg'" alt="Bruschetta Napoletana">
+                    <div class="card-corpo">
+                        <h3>Bruschetta Napoletana</h3>
+                        <p>Pão italiano tostado com tomate, alho, manjericão e azeite extravirgem.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 29,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Bruschetta Napoletana', '29,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1619452357216-e88ca8119eeb?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/focaccia.svg'" alt="Focaccia ao Alecrim">
+                    <div class="card-corpo">
+                        <h3>Focaccia ao Alecrim</h3>
+                        <p>Massa da casa assada no forno a lenha com alecrim, sal grosso e azeite.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 24,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Focaccia ao Alecrim', '24,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1690642109209-18176b898182?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/arancini.svg'" alt="Arancini">
+                    <div class="card-corpo">
+                        <h3>Arancini</h3>
+                        <p>Bolinhos de risoto recheados com mozzarella, empanados e fritos (4 unidades).</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 34,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Arancini', '34,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </section>
+
+            <section id="tradicionais" class="categoria">
+                <h2>Pizzas Tradicionais</h2>
+                <div class="grade">
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/margherita.svg'" alt="Margherita">
+                    <div class="card-corpo">
+                        <h3>Margherita</h3>
+                        <p>Molho San Marzano, mozzarella de búfala, manjericão e azeite.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 59,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Margherita', '59,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/marinara.svg'" alt="Marinara">
+                    <div class="card-corpo">
+                        <h3>Marinara</h3>
+                        <p>Molho de tomate, alho, orégano e azeite. A mais antiga de Nápoles.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 49,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Marinara', '49,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/calabresa.svg'" alt="Calabresa">
+                    <div class="card-corpo">
+                        <h3>Calabresa</h3>
+                        <p>Mozzarella, calabresa fatiada e cebola roxa.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 62,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Calabresa', '62,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1593504049359-74330189a345?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/quatro-queijos.svg'" alt="Quatro Queijos">
+                    <div class="card-corpo">
+                        <h3>Quatro Queijos</h3>
+                        <p>Mozzarella, gorgonzola, parmesão e provolone.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 66,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Quatro Queijos', '66,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1692737580563-7ba2d896f0f6?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/portuguesa.svg'" alt="Portuguesa">
+                    <div class="card-corpo">
+                        <h3>Portuguesa</h3>
+                        <p>Presunto, ovos, cebola, azeitonas e ervilhas sobre mozzarella.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 64,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Portuguesa', '64,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/diavola.svg'" alt="Diavola">
+                    <div class="card-corpo">
+                        <h3>Diavola</h3>
+                        <p>Salame picante, pimenta calabresa e mozzarella.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 69,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Diavola', '69,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+
+                <table>
+                    <caption>Tabela de preços por tamanho — Pizzas tradicionais</caption>
+                    <thead>
+                        <tr><th>Pizza</th><th class="valor">Broto (4 fatias)</th><th class="valor">Média (6 fatias)</th><th class="valor">Grande (8 fatias)</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Marinara</td><td class="valor">R$ 32,90</td><td class="valor">R$ 41,90</td><td class="valor">R$ 49,90</td></tr>
+                        <tr><td>Margherita</td><td class="valor">R$ 38,90</td><td class="valor">R$ 49,90</td><td class="valor">R$ 59,90</td></tr>
+                        <tr><td>Calabresa</td><td class="valor">R$ 39,90</td><td class="valor">R$ 51,90</td><td class="valor">R$ 62,90</td></tr>
+                        <tr><td>Portuguesa</td><td class="valor">R$ 41,90</td><td class="valor">R$ 53,90</td><td class="valor">R$ 64,90</td></tr>
+                        <tr><td>Quatro Queijos</td><td class="valor">R$ 42,90</td><td class="valor">R$ 55,90</td><td class="valor">R$ 66,90</td></tr>
+                        <tr><td>Diavola</td><td class="valor">R$ 44,90</td><td class="valor">R$ 57,90</td><td class="valor">R$ 69,90</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="especiais" class="categoria">
+                <h2>Pizzas Especiais</h2>
+                <div class="grade">
+                <article class="card destaque">
+                    <span class="selo ">Especial da casa</span>
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/lazarone.svg'" alt="Pizza Lazarone">
+                    <div class="card-corpo">
+                        <h3>Pizza Lazarone</h3>
+                        <p>Linguiça artesanal, cogumelos, azeitonas pretas e manjericão. Nossa assinatura!</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 79,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Pizza Lazarone', '79,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card destaque">
+                    <span class="selo selo-verde">Promoção</span>
+                    <img src="https://images.unsplash.com/photo-1584782930656-e2bc1e803fc7?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/parma-rucula.svg'" alt="Parma e Rúcula">
+                    <div class="card-corpo">
+                        <h3>Parma e Rúcula</h3>
+                        <p>Mozzarella de búfala, presunto de Parma, rúcula e lascas de parmesão.</p>
+                        <div class="card-rodape">
+                            <p class="preco"><span class="preco-antigo">R$ 94,90</span>R$ 84,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Parma e Rúcula', '84,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1620374645310-f9d97e733268?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/funghi.svg'" alt="Funghi al Tartufo">
+                    <div class="card-corpo">
+                        <h3>Funghi al Tartufo</h3>
+                        <p>Base branca, mix de cogumelos, mozzarella e azeite trufado.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 82,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Funghi al Tartufo', '82,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </section>
+
+            <section id="sobremesas" class="categoria">
+                <h2>Sobremesas (Dolci)</h2>
+                <div class="grade">
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/tiramisu.svg'" alt="Tiramisù">
+                    <div class="card-corpo">
+                        <h3>Tiramisù</h3>
+                        <p>Clássico italiano com mascarpone, café espresso e cacau.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 26,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Tiramisù', '26,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card destaque">
+                    <span class="selo ">Mais pedida</span>
+                    <img src="https://images.unsplash.com/photo-1767114916329-9b5649724379?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/nutella.svg'" alt="Pizza de Nutella">
+                    <div class="card-corpo">
+                        <h3>Pizza de Nutella</h3>
+                        <p>Broto com Nutella e morangos frescos.</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 39,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Pizza de Nutella', '39,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="card">
+                    
+                    <img src="https://images.unsplash.com/photo-1772494047824-c664b7e24ee8?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/cannoli.svg'" alt="Cannoli Siciliano">
+                    <div class="card-corpo">
+                        <h3>Cannoli Siciliano</h3>
+                        <p>Massa crocante recheada com creme de ricota e pistache (2 unidades).</p>
+                        <div class="card-rodape">
+                            <p class="preco">R$ 22,90</p>
+                            <button class="btn btn-pequeno" onclick="pedir('Cannoli Siciliano', '22,90')">Pedir</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </section>
+
+            <section id="bebidas" class="categoria">
+                <h2>Bebidas</h2>
+                <div class="grade grade-bebidas">
+                    <figure><img src="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bebidas.svg'" alt="Taça de vinho tinto"><figcaption>Vinho Chianti</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bebidas.svg'" alt="Refrigerantes gelados"><figcaption>Refrigerantes</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bebidas.svg'" alt="Suco de laranja natural"><figcaption>Sucos naturais</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bebidas.svg'" alt="Limonata italiana"><figcaption>Limonata italiana</figcaption></figure>
+                    <figure><img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=900&q=75&auto=format&fit=crop" onerror="this.onerror=null;this.src='img/bebidas.svg'" alt="Copo de água com gás"><figcaption>Água com ou sem gás</figcaption></figure>
+                </div>
+                <div>
+                    <table>
+                        <caption>Carta de bebidas</caption>
+                        <thead>
+                            <tr><th>Bebida</th><th class="valor">Preço</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Água mineral (com ou sem gás)</td><td class="valor">R$ 6,00</td></tr>
+                            <tr><td>Refrigerante lata</td><td class="valor">R$ 7,50</td></tr>
+                            <tr><td>Refrigerante 2 L</td><td class="valor">R$ 15,00</td></tr>
+                            <tr><td>Suco natural (laranja, limão ou uva)</td><td class="valor">R$ 12,00</td></tr>
+                            <tr><td>Limonata italiana</td><td class="valor">R$ 14,00</td></tr>
+                            <tr><td>Taça de vinho Chianti</td><td class="valor">R$ 28,00</td></tr>
+                            <tr><td>Garrafa de vinho Chianti</td><td class="valor">R$ 129,00</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="categoria">
+                <h2>Monte a sua pizza</h2>
+                <ol>
+                    <li>Escolha o <strong>tamanho</strong>: broto, média ou grande.</li>
+                    <li>Escolha até <strong>2 sabores</strong> (cobramos o de maior valor).</li>
+                    <li>Adicione uma <em>borda recheada</em> de catupiry ou cheddar (+ R$ 9,90).</li>
+                    <li>Finalize o pedido pelo telefone ou no salão.</li>
+                </ol>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="rodape">
+        <p><strong>Lazarone Pizzaria di Napoli</strong> — 30 anos de tradição, uma paixão que não sai do forno!</p>
+        <p>Rua das Pizzas, 300 — Centro · Tel.: (24) 3333-4444</p>
+        <p>Siga-nos no <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a> ·
+           Veja como chegar no <a href="https://www.google.com/maps" target="_blank" rel="noopener">Google Maps</a></p>
+        <p>Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (licença gratuita)</p>
+        <p>&copy; <span id="ano">2026</span> Lazarone Pizzaria. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
